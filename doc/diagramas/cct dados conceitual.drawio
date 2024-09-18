@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="lpX_ZkpqV6yvcHEso6yG" name="v1.2">
-        <mxGraphModel dx="634" dy="779" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="357" dy="529" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -70,7 +70,7 @@
                         <mxRectangle x="320" y="400" width="160" height="160" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="RxgOy6L4SFUtBw_ZGQsT-50" value="- OrdemPgto: representa um BigqueryOrdem&lt;br&gt;&lt;br&gt;- Lancamento: não usado" style="text;strokeColor=#314354;fillColor=#6A7D8F;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontColor=default;labelBackgroundColor=none;labelBorderColor=none;" parent="RxgOy6L4SFUtBw_ZGQsT-49" vertex="1">
+                <mxCell id="RxgOy6L4SFUtBw_ZGQsT-50" value="- OrdemPgto: representa um BigqueryOrdem&lt;br&gt;&lt;br&gt;- Lancamento: não usado" style="text;strokeColor=#36393d;fillColor=#cce5ff;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;labelBorderColor=none;" parent="RxgOy6L4SFUtBw_ZGQsT-49" vertex="1">
                     <mxGeometry y="60" width="160" height="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="RxgOy6L4SFUtBw_ZGQsT-76" value="bigqueryOrdem&lt;br&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;(ordem x operador x dia)&lt;/span&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;&lt;br&gt;&lt;/span&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=60;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;labelBorderColor=none;" parent="1" vertex="1" collapsed="1">
@@ -97,16 +97,23 @@
                         <mxRectangle x="580" y="560" width="200" height="160" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="RxgOy6L4SFUtBw_ZGQsT-85" value="OrdemPgto, Lancamento:&lt;br&gt;- Agrupa Transacao por dataOrdemCCT, Pagador.&lt;br&gt;- Representa um CNAB&lt;br&gt;&lt;br&gt;" style="text;strokeColor=#314354;fillColor=#6A7D8F;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontColor=default;labelBackgroundColor=none;labelBorderColor=none;" parent="RxgOy6L4SFUtBw_ZGQsT-84" vertex="1">
+                <mxCell id="RxgOy6L4SFUtBw_ZGQsT-85" value="OrdemPgto, Lancamento:&lt;br&gt;- Agrupa Transacao por dataOrdemCCT, Pagador.&lt;br&gt;- Representa um CNAB&lt;br&gt;&lt;br&gt;" style="text;strokeColor=#36393d;fillColor=#cce5ff;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;labelBorderColor=none;" parent="RxgOy6L4SFUtBw_ZGQsT-84" vertex="1">
                     <mxGeometry y="60" width="200" height="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="RxgOy6L4SFUtBw_ZGQsT-42" value="ItemAgrupado&lt;br&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;(TransacaoAgrupado, favorecido)&lt;br&gt;&lt;/span&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=60;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1" collapsed="1">
                     <mxGeometry x="580" y="400" width="200" height="60" as="geometry">
-                        <mxRectangle x="560" y="400" width="250" height="280" as="alternateBounds"/>
+                        <mxRectangle x="580" y="400" width="250" height="320" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="RxgOy6L4SFUtBw_ZGQsT-43" value="Sobre:&lt;br&gt;- Agrupa itens para não repetir as inúmeras transações dos vanzeiros&amp;nbsp; no extrato (regra de negócio).&lt;br&gt;&lt;br&gt;OrdemPgto:&lt;br&gt;- Agrupa: favorecido (consorcio/operadora), TransacaoAgrupado&lt;br&gt;- O valor é somado&lt;br&gt;&lt;br&gt;- Lancamento: Agrega os ItemTransacao&amp;nbsp;" style="text;strokeColor=#314354;fillColor=#6A7D8F;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontColor=default;labelBackgroundColor=none;labelBorderColor=none;" parent="RxgOy6L4SFUtBw_ZGQsT-42" vertex="1">
-                    <mxGeometry y="60" width="250" height="220" as="geometry"/>
+                <mxCell id="RxgOy6L4SFUtBw_ZGQsT-43" value="Sobre:&lt;br&gt;- Agrupa itens para não repetir as inúmeras transações dos vanzeiros&amp;nbsp; no extrato (regra de negócio).&lt;br&gt;&lt;br&gt;OrdemPgto:&lt;br&gt;- Agrupa por TransacaoAgrupado,&lt;br&gt;&amp;nbsp;favorecido (consorcio/operadora)&lt;br&gt;- DataOrdem do BQ é ignorada, usamos o dia de pagamento/tentativa de pagamento.&lt;br&gt;- O valor é somado&lt;br&gt;&lt;br&gt;Lancamento&lt;br&gt;- Agrupa: favorecido (clienteFavorecido), TransacaoAgrupado, dataOrdem&lt;br&gt;- dataOrdem é separado invidivualmente no caso do Lançamento" style="text;strokeColor=#36393d;fillColor=#cce5ff;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;labelBorderColor=none;" parent="RxgOy6L4SFUtBw_ZGQsT-42" vertex="1">
+                    <mxGeometry y="60" width="250" height="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="2" value="" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+                    <mxGeometry width="80" relative="1" as="geometry">
+                        <mxPoint x="190" y="270" as="sourcePoint"/>
+                        <mxPoint x="270" y="270" as="targetPoint"/>
+                        <Array as="points"/>
+                    </mxGeometry>
                 </mxCell>
             </root>
         </mxGraphModel>
